@@ -1,0 +1,55 @@
+humanity-ai-network/
+
+│
+
+├── README.md
+
+├── ANTI-MACHT-HANDVEST.md
+
+├── PROJECT-STRUCTUUR.md
+
+│
+
+├── governance/
+
+│   ├── principles.md
+
+│   └── independent-oversight.md
+
+│
+
+├── architecture/
+
+│   ├── network-design.md
+
+│   ├── ai-independence.md
+
+│   └── data-protection.md
+
+│
+
+├── projects/
+
+│   └── open-government/
+
+│       ├── objectives.md
+
+│       └── research-method.md
+
+│
+
+├── research/
+
+│   └── sources-and-validation.md
+
+│
+
+├── security/
+
+│   └── security-principles.md
+
+│
+
+└── development/
+
+    └── roadmap.md
